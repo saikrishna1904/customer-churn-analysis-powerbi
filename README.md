@@ -1,5 +1,7 @@
 # Customer Churn Analysis & Retention Insights Dashboard (Power BI)
 
+![Dashboard Screenshot](Churn.jpeg)
+
 ## 📊 Overview
 This project analyzes customer churn behavior using Power BI to identify key factors influencing customer attrition and provide actionable business recommendations.
 
